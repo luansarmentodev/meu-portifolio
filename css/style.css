@@ -1,6 +1,7 @@
 
 body {
     background-color: #080B08;
+    font-family: 'Montserrat', sans-serif;
 }
 
 header {
@@ -41,12 +42,10 @@ p {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    height: 90vh;
+    min-height: 90vh;
+    margin-bottom: 30px;
 }
 
-.foto-luan {
-    align-items: flex-start;
-}
 
 .sobre-mim {
     display: flex;
@@ -64,10 +63,12 @@ p {
     height: 30px;
 }
 .foto-luan {
-   width: 400px;
-   height: 400px;
-   border-radius: 50%;
-   border: 3px solid #B5F542;
+    width: 300px;
+    height: 300px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #B5F542;
 }
 
 
@@ -77,6 +78,19 @@ p {
     color: #F5F5F5;
     
 }
+
+.cards {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.habilidade {
+    margin-bottom: 30px;
+}
+.projeto {
+    margin-bottom: 30px;
+}
+
 
 
 
@@ -166,6 +180,14 @@ p {
     color: #888;
     font-size: 14px;
     margin: 0;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
 }
 
 
